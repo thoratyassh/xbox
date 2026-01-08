@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f0f0f;
+    color: white;
+}
+
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: #1b1b1b;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    color: #6cc04a;
+    letter-spacing: 2px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 14px 20px;
+    color: #ddd;
+    text-decoration: none;
+    border-left: 4px solid transparent;
+}
+
+.sidebar a:hover {
+    background-color: #262626;
+    border-left: 4px solid #6cc04a;
+    color: white;
+}
+
+    .main {
+    margin-left: 220px;
+    padding: 40px;
+    max-width: 1000px;
+
+
+
+}
+.game-row img {
+    width: 190px;        
+    height: 220px;
+    object-fit: cover;  
+    border-radius: 4px;
+}
+
+.hero {
+    background-color: #1e1e1e;
+    padding: 40px;
+    border-radius: 6px;
+}
+
+.hero h1 {
+    color: #6cc04a;
+    fon
+
+
+
+
+}
+
+
+.games-bg {
+    height: 100vh;
+    background-image: url("xbox.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 60px;
+
+    color: white;
+}
+.go-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 22px;
+    background-color: #6cc04a;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.go-btn:hover {
+    background-color: #58a93c;
+}
+
